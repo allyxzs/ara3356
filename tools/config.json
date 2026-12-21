@@ -1,0 +1,33 @@
+{
+ "n": 3356,
+ "name": "Graphs & Coordinates Pattern Finder",
+ "function": "spots the pattern in coordinate points from three values and predicts a later term",
+ "palette": "#22d3ee",
+ "layout": "dial",
+ "port": 33560,
+ "defaults": [
+  4.0,
+  5.0,
+  7.0,
+  12.0
+ ],
+ "result": [
+  70.0,
+  1.0,
+  1.0,
+  1.5
+ ],
+ "inputs": [
+  "First value",
+  "Second value",
+  "Third value",
+  "Predict term number"
+ ],
+ "outputs": [
+  "Predicted term",
+  "First jump",
+  "Jump growth",
+  "Average jump"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 14 V96 H108 M24 78 #22d3ee48 78 56 34 96 26\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"7\"/></svg>"
+}
